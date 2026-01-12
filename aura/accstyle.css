@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url('background4.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 60px;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+#accdetails{
+    margin-top: 100px;
+    margin-left: 30px;
+    margin-right:30px ;
+    box-shadow: 10px 10px 10px rgb(255, 255, 255);
+}
+#accdetails legend{
+    margin-left: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: x-large;
+}
+#accdetails label{
+    margin-left: 10px;
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    font-weight: 500;
+    
+}
+#accdetails input{
+    background: none;
+    margin-left: 20px;
+    width:80%;
+    margin-bottom: 30px;
+    height:25px
+}
+#accdetails button{
+    background-color: #7e7c7c;
+    color: aliceblue;
+    padding: 10px;
+    border-radius: 15px;
+    border: none;
+}
+#accdetails button:hover{
+    background-color: #333;
+    color: red;
+}
+#accdetails .Submit{
+    background-color: green;
+    margin-left:35%;
+    width: 25%;
+    margin-bottom: 40px;
+    border: none;
+}
+#accdetails .Submit:hover{
+    background-color:green
+
+
+}
+#accdetails button.bckhome{
+    background-color: #7e7c7c(155, 155, 10);
+    border: none;
+
+}
+
+#accdetails button.logout{
+    background-color: rgb(177, 11, 11);
+    border: none;
+    
+}
+#accdetails button.logout:hover{
+    color: black;  
+}
+#accdetails button.bckhome{
+    margin-left:35%;
+    width: 25%;
+    margin-bottom: 40px;
+}
+#accdetails button.logout{
+    margin-left:35%;
+    width: 25%;
+    margin-bottom: 40px;
+
+}
